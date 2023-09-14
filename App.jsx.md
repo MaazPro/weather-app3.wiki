@@ -1,8 +1,8 @@
-• Line : 
+• Line 1: This statement imports specific components (CircularProgress, Slide, TextField) from the Material-UI library `@mui/material`. Material-UI is a popular library for building user interfaces in React, and these components can be used in your application.
 
-• Line :
+• Line 2: This statement imports two React hooks, `useEffect` and `useState`, from the React library. These hooks are fundamental for managing state and handling side effects in React components.
 
-• Line :
+• Line 3: This statement imports a CSS file named `App.css.` This file likely contains styles that will be applied to the components in your React application, helping you control the visual appearance of your app.
 
 • Line :
 
