@@ -4,29 +4,29 @@
 
 • Line 3: This statement imports a CSS file named `App.css.` This file likely contains styles that will be applied to the components in your React application, helping you control the visual appearance of your app.
 
-• Line :
+• Line 4: Functional component named `App`.
 
-• Line :
+• Line 5: This line declares a state variable `cityName` and its corresponding setter function `setCityName`. It initializes `cityName` with the default value "Rome." This state variable represents the name of a city which is set as the default value of the variable `cityName`.
 
-• Line :
+• Line 6: This line declares a state variable `inputText` and its corresponding setter function `setInputText`. It initializes `inputText` with an empty string. This state variable represents text input from a user.
 
-• Line :
+• Line 7: This line declares a state variable `data` and its corresponding setter function `setData`. It initializes `data` with an empty object. This state variable is used to store fetched data.
 
-• Line :
+• Line 8: This line declares a state variable `error` and its corresponding setter function `setError`. It initializes `error` with `false`. This state variable is used to manage error states in the component.
 
-• Line :
+• Line 9: This line declares a state variable `loading` and its corresponding setter function `setLoading`. It initializes `loading` with `true`. This state variable is used to track whether data is currently being fetched or loaded.
 
-• Line :
+• Line 11 & 28: This useEffect hook is executed when either the cityName or error dependencies change. It means that when the city name or the error state changes, the code within the effect block will run.
 
-• Line :
+• Line 12- 14: This is a network request made using the fetch API to retrieve weather data from a specific URL. The URL is constructed based on the cityName and an API key, requesting weather data in metric units.
 
-• Line :
+• Line 15 - 22: This chain of .then handlers processes the response from the API. It checks if the response status is 200 (OK). If it is, it resets the error state to false (if it was previously true) and parses the response as JSON. If the response status is not 200, it throws an error with the message "Something went wrong."
 
-• Line :
+• Line 23 -  25: If the response is successfully parsed as JSON, this handler sets the data state to the retrieved data. The data state likely contains weather-related information.
 
-• Line :
+• Line 26: If any error occurs during the fetch operation (e.g., network issues), it catches the error and sets the `error` state to `true`, indicating that something went wrong.
 
-• Line :
+• Line 27: This `finally` block ensures that the `loading` state is set to `false` regardless of whether the fetch operation succeeds or fails. It indicates that loading is complete.
 
 • Line :
 
