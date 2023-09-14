@@ -36,7 +36,7 @@
 
 • Line 33: After setting the `cityName` state, this line clears the input field by setting its value to an empty string (`""`). This clears the text entered by the user, providing a clean input field for a new search.
 
-• Line 37:Return block of the `App` component.
+• Line 37: Return block of the `App` component.
 
 • Line :
 
