@@ -28,15 +28,15 @@
 
 • Line 27: This `finally` block ensures that the `loading` state is set to `false` regardless of whether the fetch operation succeeds or fails. It indicates that loading is complete.
 
-• Line :
+• Line 30: This line declares a function named `handleSearch` that takes an event `e` as a parameter.
 
-• Line :
+• Line 31: This conditional statement checks if the key pressed within the event `e` is the "Enter" key. It ensures that the following code block is executed only when the "Enter" key is pressed.
 
-• Line :
+• Line 32:  When the "Enter" key is pressed, this line sets the `cityName` state to the value entered in the input field `e.target.value` It updates the city name to initiate a new weather search based on the entered value.
 
-• Line :
+• Line 33: After setting the `cityName` state, this line clears the input field by setting its value to an empty string (`""`). This clears the text entered by the user, providing a clean input field for a new search.
 
-• Line :
+• Line 37:Return block of the `App` component.
 
 • Line :
 
