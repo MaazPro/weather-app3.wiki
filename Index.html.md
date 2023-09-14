@@ -1,3 +1,4 @@
+* The title of the tab.
 ```javascript 
- <title>React Shopping Cart</title>
+ <title>React App</title>
 ```
