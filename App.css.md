@@ -82,29 +82,24 @@
 
 •	Line 61: Defines a smooth transition effect for the "transform" property with a duration of 0.2 seconds. This transition effect will be applied when the "transform" property is changed, creating a smooth animation.
 
-•	Line :
+•	Line 64: This selector targets HTML elements with the class name "box" when they are in a hovered state (when the mouse pointer is over the element).
 
-•	Line :
+•	Line 65: This CSS property applies a transformation to the element when hovered. It scales the element up by a factor of 1.1, making it 10% larger than its original size. This creates a zoom-in effect when hovering over the element.
 
-•	Line :
+•	Line 68: This is a media query that targets screens with a maximum width of 730 pixels. It allows you to apply specific styles when the screen size falls within this range.
 
-•	Line :
+•	Line 69: This selector targets HTML elements with the class name "bg_img" within the specified media query.
 
-•	Line :
+•	Line 70: Within the media query, this CSS property sets padding for the "bg_img" elements. It applies 2 rems (a unit of measurement) of padding to the top and bottom of these elements, effectively adding vertical spacing when the screen width is 730 pixels or less.
 
-•	Line :
+•	Line 75: This selector targets HTML elements with the class name "box_container."
 
-•	Line :
+•	Line 76: This CSS property is applied to the "box_container" elements and changes their flex container direction to "column." In a "column" flex direction, child elements are stacked vertically, one on top of the other, instead of the default horizontal arrangement ("row").
 
-•	Line :
+•	Line 77 - 78: These selectors target HTML elements with either the class name "box" or the class name "input."
 
-•	Line :
+•	Line 79: This CSS property sets the width of the targeted elements to 70% of the viewport width (70vw). It makes these elements occupy 70% of the available horizontal space in the viewport.
 
-•	Line :
-
-•	Line :
-
-•	Line :
 ```css
 1 @import url("https://fonts.googleapis.com/css2?family=Unbounded&display=swap");
 
