@@ -51,17 +51,19 @@
    - `onChange={(e) => setInputText(e.target.value)}`: Handles changes in the input field by updating the `inputText` state.
    - `onKeyDown={handleSearch}`: Listens for keydown events, likely for triggering a search when the "Enter" key is pressed.
 
-• Line :
+• Line 50: Displays the name of the city based on the `data` state.
 
-• Line :
+• Line 51 - 55:Groups weather-related information. It contains an image and a `h1` element displaying the main weather condition.
 
-• Line :
+• Line 52: Displays a weather icon based on the `data.weather[0].icon` property.
 
-• Line :
+• Line 59: Displays the current temperature in Celsius, rounded to the nearest integer.
 
-• Line :
+• Line 61:  This component from Material-UI provides a slide-in animation effect when `loading` is `false`. It contains weather-related data within a container.
 
-• Line :
+• Line 62: This is a container for displaying weather-related information in separate boxes.
+
+* Lines 63 & 68 & 72: `div` elements with className "box": Each `div` represents a box containing specific weather information, such as humidity, wind speed, and "feels like" temperature. Each box includes a label `(p)` and the corresponding data `(h1)`.
 
 ```javascript
 1 import { CircularProgress, Slide, TextField } from "@mui/material";
