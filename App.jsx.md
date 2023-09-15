@@ -38,11 +38,18 @@
 
 • Line 37: Return block of the `App` component.
 
-• Line :
+• Line 38: This is the main container for displaying weather information.
 
-• Line :
+• Line 39 & 80: This conditional rendering checks if the 'loading' state is 'false'. If 'loading' is 'false', it displays weather information; otherwise, it shows a circular progress indicator 
 
-• Line :
+• Line 41 - 49: This component represents an input field for searching a location. It includes the following props:
+   - 'variant="filled"': Specifies the input field's appearance as "filled."
+   - label="Search location"`: Sets the label for the input field.
+   - `className="input"`: Applies the CSS class "input" to style the input field.
+   - `error={error}`: Indicates whether there is an error, likely for displaying error styles.
+   - `value={inputText}`: Binds the input field's value to the `inputText` state.
+   - `onChange={(e) => setInputText(e.target.value)}`: Handles changes in the input field by updating the `inputText` state.
+   - `onKeyDown={handleSearch}`: Listens for keydown events, likely for triggering a search when the "Enter" key is pressed.
 
 • Line :
 
