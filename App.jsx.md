@@ -63,7 +63,7 @@
 
 • Line 62: This is a container for displaying weather-related information in separate boxes.
 
-* Lines 63 & 68 & 72: `div` elements with className "box": Each `div` represents a box containing specific weather information, such as humidity, wind speed, and "feels like" temperature. Each box includes a label `(p)` and the corresponding data `(h1)`.
+*Lines 63 & 68 & 72: `div` elements with className "box": Each `div` represents a box containing specific weather information, such as humidity, wind speed, and "feels like" temperature. Each box includes a label `(p)` and the corresponding data `(h1)`.
 
 ```javascript
 1 import { CircularProgress, Slide, TextField } from "@mui/material";
